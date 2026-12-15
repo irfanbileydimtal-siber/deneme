@@ -1,1 +1,1 @@
-print("dayak geliyor....")
+print("sevgi geliyor....")
